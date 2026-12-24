@@ -1,0 +1,11 @@
+DECISION   DEC-014
+Answers    REQ-014, SHA-256 471ae73d4c4d59b70ed1a12e2c6e0da0e2552409a512422d51db87e18a4d3f64
+Date       2026-12-24
+
+Decision   APPROVED
+
+Points
+  1. The two new files, as the request says.
+
+Not covered
+  - the merge, which is its own request
