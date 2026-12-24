@@ -1,0 +1,4 @@
+n	time_utc	effect	file	sha256
+1	2026-12-24 17:36:48Z	recorded	decisions/DEC-014.txt	a3cdeef89342e746de0188cefac4128353d17403b554043c48522fe85c753b5d
+2	2026-12-24 17:36:48Z	created	reports/export.py	d35a0a3855f251edf858dea34f2b9bcc3b1eef62e5b5737138dbdc318fe043df
+3	2026-12-24 17:36:48Z	created	tests/test_export.py	b4ede17386915a6d5aa2590ed418a84a05293bb30080a8344e470aecda862f60
