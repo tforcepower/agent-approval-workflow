@@ -1,0 +1,3 @@
+step	effect	target	check before	check after
+1	create	path/of/a/new/file	the target does not exist	SHA-256 equals the reviewed file
+2	run	the test command	step 1 is done	the exact result that was expected

@@ -1,0 +1,13 @@
+DECISION   DEC-000
+Answers    REQ-000, SHA-256 of the request file
+Date       YYYY-MM-DD
+
+Decision   APPROVED, REFUSED or CHANGED
+
+Points
+  1. one point, one sentence
+
+Not covered
+  - what this decision does not touch
+
+(Written once. A change of mind is a new decision with a new ID that names this one.)

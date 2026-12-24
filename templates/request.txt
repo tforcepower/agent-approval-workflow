@@ -1,0 +1,21 @@
+REQUEST    REQ-000
+Title      One line: what this step does
+
+Authorises
+  - create  path/of/a/new/file
+  - change  path/of/an/existing/file, lines or function
+
+Does NOT authorise
+  - any other file
+  - any deploy, any deletion, any spending, any new dependency
+
+Limits
+  - time, cost or number of tries
+
+Finished when
+  - one line that anyone can check, with the command that checks it
+
+If something else happens
+  - stop, change nothing more, and show the output
+
+To approve, reply with exactly:   APPROVE REQ-000
