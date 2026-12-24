@@ -1,0 +1,19 @@
+REQUEST    REQ-014
+Title      Add CSV export to the reports page
+
+Authorises
+  - create  reports/export.py
+  - create  tests/test_export.py
+
+Does NOT authorise
+  - any change to an existing file
+  - any deploy, any new dependency
+
+Finished when
+  - python3 -m unittest discover tests  says OK, with no test skipped
+  - git status shows two new files and nothing modified
+
+If something else happens
+  - stop, change nothing more, and show the output
+
+To approve, reply with exactly:   APPROVE REQ-014
